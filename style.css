@@ -97,6 +97,8 @@ h1, h2, h3, p { margin-top: 0; }
 .product-tag { position: absolute; top: 12px; left: 12px; padding: 6px 9px; background: rgba(247,244,237,.93); color: var(--olive-dark); font-size: 9px; letter-spacing: .04em; }
 .quick-add { position: absolute; right: 12px; bottom: 12px; width: 34px; height: 34px; border: 0; border-radius: 50%; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 21px; line-height: 1; transition: background .2s, color .2s, transform .2s; }
 .quick-add:hover { transform: rotate(90deg); background: var(--olive); color: white; }
+.spirit-add { margin-top: 10px; padding: 6px 9px; border: 1px solid var(--line); background: transparent; color: var(--olive-dark); cursor: pointer; font-size: 9px; letter-spacing: .03em; transition: background .2s, color .2s, border-color .2s; }
+.spirit-add:hover, .spirit-add:focus-visible { border-color: var(--olive); background: var(--olive); color: white; }
 .product-info { display: flex; justify-content: space-between; gap: 8px; padding-top: 14px; }
 .product-info h3 { margin: 0 0 7px; font: 500 13px var(--serif); letter-spacing: .04em; }
 .product-info p { margin: 0; color: var(--muted); font-size: 9px; letter-spacing: .03em; }

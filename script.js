@@ -25,7 +25,7 @@ filterButtons.forEach((button) => {
   });
 });
 
-document.querySelectorAll(".quick-add").forEach((button) => {
+document.querySelectorAll(".quick-add, .spirit-add").forEach((button) => {
   button.addEventListener("click", () => {
     itemCount += 1;
     cartCount.textContent = String(itemCount);
